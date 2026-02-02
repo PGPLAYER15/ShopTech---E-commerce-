@@ -1,0 +1,116 @@
+/* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    animation: slideDown 0.5s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Brand/Logo ===== */
+.navbar-brand .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* ===== Nav Links ===== */
+.navbar-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+
+.navbar-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbar-links a:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-links a.active {
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.1);
+}
+
+/* ===== Cart Badge ===== */
+.cart-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: #38bdf8;
+    color: #fff;
+    border-radius: 10px;
+    margin-left: 0.5rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem;
+    }
+
+    .navbar-links {
+        gap: 1rem;
+    }
+
+    .navbar-links a {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ===== Light Mode ===== */
+@media (prefers-color-scheme: light) {
+    .navbar {
+        background: linear-gradient(145deg, #ffffff, #f5f5f5);
+        border-bottom-color: rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-brand .logo {
+        color: #213547;
+    }
+
+    .navbar-links a {
+        color: rgba(0, 0, 0, 0.6);
+    }
+
+    .navbar-links a:hover {
+        color: #213547;
+        background: rgba(0, 0, 0, 0.05);
+    }
+}

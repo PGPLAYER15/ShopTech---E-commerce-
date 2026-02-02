@@ -1,0 +1,82 @@
+/* ===== NotFound Page ===== */
+.notfound-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    padding: 2rem;
+}
+
+.notfound-content {
+    text-align: center;
+    max-width: 500px;
+}
+
+.notfound-code {
+    font-size: 8rem;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, #38bdf8, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.notfound-content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 1rem 0;
+    color: #fff;
+}
+
+.notfound-content p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0 0 2rem 0;
+    line-height: 1.6;
+}
+
+.notfound-btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    border-radius: 12px;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.notfound-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.4);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .notfound-code {
+        font-size: 5rem;
+    }
+
+    .notfound-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .notfound-content p {
+        font-size: 1rem;
+    }
+}
+
+/* ===== Light Mode ===== */
+@media (prefers-color-scheme: light) {
+    .notfound-content h1 {
+        color: #213547;
+    }
+
+    .notfound-content p {
+        color: rgba(0, 0, 0, 0.5);
+    }
+}

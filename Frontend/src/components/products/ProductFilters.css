@@ -1,0 +1,119 @@
+/* ===== Product Filters Container ===== */
+.product-filters {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Search Container ===== */
+.search-container {
+    position: relative;
+    width: 100%;
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.875rem 1rem 0.875rem 3rem;
+    font-size: 1rem;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.search-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.1rem;
+    opacity: 0.6;
+}
+
+/* ===== Category Filters ===== */
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.category-btn {
+    padding: 0.5rem 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.1);
+}
+
+.category-btn.active {
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    border-color: transparent;
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .product-filters {
+        padding: 1rem;
+    }
+
+    .category-filters {
+        justify-content: center;
+    }
+
+    .category-btn {
+        padding: 0.4rem 1rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* ===== Light Mode ===== */
+@media (prefers-color-scheme: light) {
+    .product-filters {
+        background: linear-gradient(145deg, #ffffff, #f5f5f5);
+        border: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .search-input {
+        background: #fff;
+        border: 2px solid rgba(0, 0, 0, 0.1);
+        color: #213547;
+    }
+
+    .search-input::placeholder {
+        color: rgba(0, 0, 0, 0.4);
+    }
+
+    .category-btn {
+        border-color: rgba(0, 0, 0, 0.15);
+        color: rgba(0, 0, 0, 0.6);
+    }
+}
